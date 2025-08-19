@@ -163,3 +163,11 @@ O site é totalmente responsivo e funciona em:
 
 **Desenvolvido para XP Trader Nelogica - Teste de Prompt Mini Dólar**
 
+
+
+### Importação de Dados XLSX
+- Agora você pode importar dados de arquivos `.xlsx` diretamente para o site.
+- As colunas esperadas no seu arquivo Excel são: `Horario` ou `Time`, `Abertura` ou `Open`, `Maxima` ou `High`, `Minima` ou `Low`, `Fechamento` ou `Close`.
+
+
+
